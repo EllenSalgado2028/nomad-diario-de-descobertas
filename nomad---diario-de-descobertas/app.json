@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "nomad---diario-de-descobertas",
+    "slug": "snack-817a688e-8575-4dd1-8250-14067b5c2ee8",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "description": "O NOMAD é um aplicativo de diário de lugares visitados. A proposta é registrar experiências, guardar locais importantes e acompanhar as próprias descobertas."
+  }
+}
